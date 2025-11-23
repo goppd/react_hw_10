@@ -1,0 +1,7 @@
+.app {
+  min-height: 100vh;
+  background: #f3f0ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
